@@ -1,16 +1,114 @@
-# React + Vite
+📊 Interactive Analytics Dashboard (Admin Panel)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, responsive Admin Analytics Dashboard built using React, Tailwind CSS (v4), and Recharts.
+The dashboard visualizes key business metrics and user data with a clean UI, dark mode support, and interactive features.
 
-Currently, two official plugins are available:
+🛠️ Tech Stack
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Frontend: React (Vite)
 
-## React Compiler
+Styling: Tailwind CSS v4
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Charts: Recharts
 
-## Expanding the ESLint configuration
+State Management: React Hooks
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Persistence: LocalStorage (for dark mode)
+
+Build Tool: Vite
+
+✨ Features
+📈 Analytics & Visualization
+
+KPI cards with growth indicators
+
+Line chart for User Growth
+
+Bar chart for Revenue Trends
+
+👥 User Management
+
+Users table with:
+
+Search functionality
+
+Sorting by name
+
+Status badges (Active / Inactive)
+
+Clean, admin-style table layout
+
+🌗 Dark Mode
+
+Toggle between Light & Dark mode
+
+Preference saved using localStorage
+
+Charts and UI adapt automatically
+
+🎨 UI/UX
+
+Responsive (mobile → desktop)
+
+Sidebar navigation
+
+Topbar with user avatar
+
+Clean spacing & visual hierarchy
+
+Modern SaaS-style design
+
+📂 Project Structure
+src/
+│── pages/
+│   └── Dashboard.jsx   # Main dashboard (single-file implementation)
+│
+│── App.jsx             # App root
+│── main.jsx            # React entry point
+│── index.css           # Tailwind v4 import
+
+⚙️ Installation & Setup
+# Clone the repository
+git clone <your-repo-url>
+
+# Navigate to project
+cd admin-dashboard
+
+# Install dependencies
+npm install
+
+# Start development server
+npm run dev
+
+🧠 Key Learnings
+
+Implemented data visualization using Recharts
+
+Built a responsive admin dashboard with Tailwind CSS
+
+Understood Tailwind v4 breaking changes
+
+Implemented dark mode with persistence
+
+Improved UI through spacing, layout, and hierarchy
+
+Debugged real-world frontend tooling issues (Node, Tailwind, Vite)
+
+📌 Future Enhancements
+
+Backend integration (Node.js / Firebase)
+
+Role-based authentication
+
+Pagination for users table
+
+Export data (CSV / PDF)
+
+Notifications panel
+
+👨‍💻 Author
+
+Aatif
+B.Tech – Information Technology
+Aspiring Full Stack Developer | UI/UX | Frontend
+📍 India
